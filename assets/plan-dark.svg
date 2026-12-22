@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 384" role="img" aria-labelledby="t">
+<title id="t">terraform plan: Eduardo Zuchetti, Uberlândia MG, Enkel TI. AWS, Terraform e TypeScript.</title>
+<style>
+text{font:20px ui-monospace,SFMono-Regular,"Cascadia Mono",Consolas,Menlo,"DejaVu Sans Mono",monospace;white-space:pre}
+.r{animation:a .35s ease-out backwards}
+@keyframes a{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){.r{animation:none}}
+</style>
+<rect x="1" y="1" width="718" height="382" rx="14" fill="#14111f" stroke="#2e2843" stroke-width="2"/>
+<text class="r" style="animation-delay:0.00s" x="36" y="58" xml:space="preserve"><tspan fill="#9a91b5">$ </tspan><tspan fill="#e9e5f5">terraform plan</tspan></text>
+
+<text class="r" style="animation-delay:0.26s" x="36" y="122" xml:space="preserve"><tspan fill="#5fd39a">+ </tspan><tspan fill="#b79cff">resource </tspan><tspan fill="#ffc27a">"pessoa" "eduardo_zuchetti"</tspan><tspan fill="#e9e5f5"> {</tspan></text>
+<text class="r" style="animation-delay:0.39s" x="36" y="154" xml:space="preserve"><tspan fill="#5fd39a">    + </tspan><tspan fill="#e9e5f5">base    = </tspan><tspan fill="#ffc27a">"Uberlândia, MG"</tspan></text>
+<text class="r" style="animation-delay:0.52s" x="36" y="186" xml:space="preserve"><tspan fill="#5fd39a">    + </tspan><tspan fill="#e9e5f5">empresa = </tspan><tspan fill="#ffc27a">"Enkel TI"</tspan></text>
+<text class="r" style="animation-delay:0.65s" x="36" y="218" xml:space="preserve"><tspan fill="#5fd39a">    + </tspan><tspan fill="#e9e5f5">stack   = </tspan><tspan fill="#ffc27a">["AWS", "Terraform", "TypeScript"]</tspan></text>
+<text class="r" style="animation-delay:0.78s" x="36" y="250" xml:space="preserve"><tspan fill="#5fd39a">    + </tspan><tspan fill="#e9e5f5">status  = </tspan><tspan fill="#ffc27a">"Criando coisas por aqui..."</tspan></text>
+<text class="r" style="animation-delay:0.91s" x="36" y="282" xml:space="preserve"><tspan fill="#e9e5f5">  }</tspan></text>
+
+<text class="r" style="animation-delay:1.17s" x="36" y="346" xml:space="preserve"><tspan fill="#e9e5f5">Plan: </tspan><tspan fill="#5fd39a">1 to add</tspan><tspan fill="#e9e5f5">, 0 to change, 0 to destroy.</tspan></text>
+</svg>
